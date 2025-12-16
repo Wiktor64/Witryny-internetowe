@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        .szary {
+            background-color: #d3d3d3;
+        }
+    </style>
+</head>
+<body>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+        <th class="szary" colspan="2">Osoby</th>
+        <th class="szary" colspan="3">Zajęcia</th>
+    </tr>
+    <tr>
+        <th>Imię</th>
+        <th>Nazwisko</th>
+        <th>Godzina</th>
+        <th colspan="2">Grupa</th>
+    </tr>
+    <tr>
+        <td>A</td>
+        <td>D</td>
+        <td rowspan="2">13:00</td>
+        <td>1</td>
+        <td>a</td>
+    </tr>
+    <tr>
+        <td>B</td>
+        <td>E</td>
+        <td>2</td>
+        <td>b</td>
+    </tr>
+    <tr>
+        <td>C</td>
+        <td>F</td>
+        <td colspan="3">14:00, grupa 3a</td>
+    </tr>
+</table>
+
+</body>
+</html>
